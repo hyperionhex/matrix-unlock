@@ -1,0 +1,1 @@
+package android.graphics; public final class RenderNode { public RenderNode(String n) {} public boolean setPosition(int a, int b, int c, int d) { return false; } public RecordingCanvas beginRecording(int w, int h) { return null; } public void endRecording() {} }

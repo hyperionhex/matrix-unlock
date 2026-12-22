@@ -1,0 +1,1 @@
+package de.robv.android.xposed; public abstract class XC_MethodHook { public static class MethodHookParam { public Object thisObject; public Object[] args; public void setResult(Object r) {} } public class Unhook {} protected void beforeHookedMethod(MethodHookParam p) throws Throwable {} protected void afterHookedMethod(MethodHookParam p) throws Throwable {} }

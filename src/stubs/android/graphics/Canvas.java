@@ -1,0 +1,1 @@
+package android.graphics; public class Canvas { public boolean isHardwareAccelerated() { return false; } public void drawRect(float a, float b, float c, float d, Paint p) {} public void drawCircle(float x, float y, float r, Paint p) {} public void drawColor(int c) {} }

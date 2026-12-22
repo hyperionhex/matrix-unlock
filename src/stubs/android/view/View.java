@@ -1,0 +1,1 @@
+package android.view; public class View { public final int getWidth() { return 0; } public final int getHeight() { return 0; } public final android.content.Context getContext() { return null; } public boolean postDelayed(Runnable r, long ms) { return false; } }
